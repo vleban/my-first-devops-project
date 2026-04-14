@@ -1,0 +1,3 @@
+linux is powerful
+user 123
+
